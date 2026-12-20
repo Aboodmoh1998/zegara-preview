@@ -1,0 +1,12 @@
+/* Preserve the original photograph's full landscape composition. */
+#introducing .editorial{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(26px,5vw,80px)}
+#introducing .editorial-image{min-width:0;width:100%;margin:0;background:var(--ivory)}
+#introducing .skyline-editorial{display:block;width:100%;height:auto;max-height:none;aspect-ratio:16/9;object-fit:contain;object-position:center;border:1px solid rgb(28 37 54/.15)}
+#introducing figcaption{display:flex;align-items:center;gap:9px;margin:0;padding:12px 0 0;color:var(--navy);font:600 .66rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+#introducing figcaption::before{content:"";width:22px;height:1px;background:var(--gold)}
+@media(max-width:760px){
+  #introducing.section{padding-block:48px}
+  #introducing .editorial{grid-template-columns:minmax(0,1fr);gap:22px}
+  #introducing .text-link{margin-top:12px}
+  #introducing figcaption{padding-top:9px}
+}
