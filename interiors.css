@@ -1,0 +1,148 @@
+.guest-interior {
+  --interior-ink: #1C2536;
+  --interior-navy: #1C2536;
+  --interior-gold: #C5A574;
+  --interior-paper: #FFFFFF;
+  --interior-brown: #1C2536;
+  --interior-line: #C5A5744f;
+  --interior-heading: var(--serif, Georgia, serif);
+  color: var(--interior-paper);
+  background: var(--interior-ink);
+  margin: 0;
+}
+.guest-interior * { box-sizing: border-box; }
+.guest-interior :is(main, footer) a { color: inherit; }
+.guest-interior :focus-visible { outline: 2px solid #C5A574; outline-offset: 5px; }
+.guest-interior [id] { scroll-margin-block-start: 100px; }
+.interior-skip { position: fixed; inset: 10px auto auto 10px; z-index: 12; background: #FFFFFF; color: #1C2536 !important; padding: 10px; translate: 0 -150%; }
+.interior-skip:focus { translate: 0; }
+.interior-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(530px, 53vw, 790px);
+  overflow: clip;
+  padding: clamp(92px, 10vw, 163px) max(6vw, calc((100% - 1440px) / 2));
+}
+.interior-art {
+  position: absolute;
+  z-index: -2;
+  inset: 0 0 0 34%;
+  background: #1C2536 url('./concept-architecture.webp') 58% 48% / cover no-repeat;
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+}
+.interior-hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #1C2536 28%, #1C2536cf 45%, #1C253624 76%);
+}
+.interior-hero::after {
+  content: '';
+  position: absolute;
+  inset: 28px 6%;
+  border-block-end: 1px solid #C5A57453;
+  pointer-events: none;
+}
+.interior-about .interior-art { background-image: url('./studio-facade.webp'); background-position: 49% 54%; }
+.interior-services .interior-art { inset-inline-start: 27%; background-position: 72% 68%; clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); }
+.interior-contact .interior-art { inset: 28px 6% 28px 51%; clip-path: none; border: 1px solid #C5A57453; background-position: 60% 26%; }
+.interior-contact { min-height: clamp(500px, 46vw, 670px); }
+.interior-heading { max-width: 100%; }
+.interior-kicker {
+  margin: 0 0 18px;
+  color: var(--interior-gold);
+  font-size: .72rem;
+  letter-spacing: .23em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  font-weight: 750;
+}
+.interior-kicker::before { content: ''; display: inline-block; inline-size: 29px; border-block-start: 1px solid currentColor; margin-inline-end: 12px; vertical-align: middle; }
+.interior-hero h1, .interior-section h2, .interior-invitation h2, .interior-section h3 {
+  font-family: var(--interior-heading);
+  font-weight: 500;
+  margin: 0;
+  line-height: .91;
+  letter-spacing: -.035em;
+}
+.interior-hero h1 { font-size: clamp(4.35rem, 8.3vw, 8.7rem); overflow-wrap: anywhere; }
+.interior-hero h1 em { display: block; margin-block-start: .06em; }
+.guest-interior h1 em, .guest-interior h2 em { color: var(--interior-gold); }
+.interior-intro { max-width: 39ch; margin: 26px 0 20px; color: #FFFFFF; line-height: 1.7; }
+.interior-caption { position: absolute; inset: auto 6% 38px auto; color: #FFFFFF; padding: 5px 9px; background: #1C2536da; text-transform: uppercase; font-size: .65rem; letter-spacing: .13em; }
+.interior-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  border-block-end: 1px solid var(--interior-line);
+  width: fit-content;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: var(--interior-gold) !important;
+  letter-spacing: .12em;
+  font-size: .72rem;
+  font-weight: 750;
+}
+.interior-text-link:hover { border-color: currentColor; }
+.interior-paper { background: var(--interior-paper); color: var(--interior-ink); }
+.interior-paper h2 em, .interior-paper .interior-kicker, .interior-paper .interior-text-link { color: var(--interior-brown) !important; }
+.interior-section { padding: clamp(65px, 8vw, 135px) max(6vw, calc((100% - 1440px) / 2)); }
+.interior-section h2, .interior-invitation h2 { font-size: clamp(3.3rem, 6.25vw, 6.4rem); }
+.interior-section h3 { font-size: clamp(2.25rem, 4vw, 3.8rem); }
+.interior-section p:not(.interior-kicker) { color: #1C2536; max-width: 53ch; line-height: 1.72; }
+.interior-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(25px, 8vw, 135px); align-items: start; }
+.interior-principles { margin: 0; border-block-end: 1px solid #1C25362b; }
+.interior-principles div { padding: 22px 5px 20px; border-block-start: 1px solid #1C25362b; }
+.interior-principles dt { font: 500 clamp(2rem, 3vw, 3rem)/1 var(--interior-heading); }
+.interior-principles dd { margin: 7px 0 0; color: #1C2536; }
+.interior-invitation { padding: clamp(48px, 7vw, 110px) max(6vw, calc((100% - 1440px) / 2)); display: flex; justify-content: space-between; gap: 28px; align-items: center; background: var(--interior-navy); }
+.interior-invitation h2 { font-size: clamp(2.9rem, 5vw, 5.6rem); }
+.interior-button { display: inline-flex; gap: 12px; justify-content: center; align-items: center; min-height: 48px; flex: none; font-size: .75rem; text-decoration: none; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; padding: 11px 17px; background: var(--interior-gold); color: var(--interior-ink) !important; }
+.interior-button:hover { background: var(--interior-paper); }
+.interior-footer { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 35px; justify-content: space-between; padding: 32px 6%; border-block-start: 1px solid var(--interior-line); font-size: .82rem; }
+.interior-footer a { text-decoration: none; }
+.interior-footer p { margin: 0; }
+.interior-footer small { color: #FFFFFF; }
+.interior-wordmark { font: 500 2rem/.95 var(--interior-heading); letter-spacing: .16em; color: var(--interior-gold) !important; }
+.interior-directory { display: grid; grid-template-columns: minmax(0, .48fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 82px); margin-block-start: 39px; }
+.interior-directory ol { padding: 0; margin: 0; list-style: none; border-block-start: 1px solid #1C25362b; }
+.interior-directory nav a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 13px 8px; min-height: 54px; border-block-end: 1px solid #1C25362b; text-decoration: none; font: 500 clamp(1.4rem, 2.5vw, 2.15rem)/.98 var(--interior-heading); overflow-wrap: anywhere; }
+.interior-directory nav a small, .interior-directory nav a span { font: 700 .68rem/1 var(--sans); color: var(--interior-brown); }
+.interior-directory nav a:hover,
+.interior-directory nav a:focus-visible,
+.interior-directory:not(:has(.interior-service-panel:target)) a[href="#brokerage"],
+.interior-directory:has(#brokerage:target) a[href="#brokerage"],
+.interior-directory:has(#buying:target) a[href="#buying"],
+.interior-directory:has(#selling:target) a[href="#selling"],
+.interior-directory:has(#investment:target) a[href="#investment"] { background: #C5A57440; }
+.interior-service-panel { display: none; }
+.interior-service-panel:target, .interior-service-panels:not(:has(.interior-service-panel:target)) .interior-service-panel:first-child { display: block; }
+.interior-service-image { aspect-ratio: 1.8; background: #1C2536 url('./concept-architecture.webp') center 46% / cover no-repeat; outline: 1px solid #FFFFFF8a; outline-offset: -11px; }
+.interior-service-image.service-brokerage { background-image: url('./studio-facade.webp'); background-position: center 37%; }
+.interior-service-image.service-buying { background-position: 79% 76%; background-size: 150%; }
+.interior-service-image.service-selling { background-position: 36% 52%; background-size: 185%; }
+.interior-service-image.service-investment { background-position: 52% 24%; background-size: 120%; }
+.interior-service-copy { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px; padding: 26px 0; border-block-end: 1px solid #1C25362b; }
+.interior-service-copy > span { font: 500 clamp(3rem, 6vw, 6rem)/.84 var(--interior-heading); color: var(--interior-brown); }
+.interior-contact-note { padding: clamp(23px, 5vw, 58px); border: 1px solid #1C253663; border-block-start: 2px solid var(--interior-brown); background: #FFFFFF; }
+.interior-location { border-block-start: 1px solid #1C25362b; padding-top: 14px; }
+@media (max-width: 760px) {
+  .interior-hero { min-height: 535px; align-items: end; padding-block: 115px 81px; }
+  .interior-hero h1 { font-size: clamp(3.1rem, 11vw, 5rem); }
+  .interior-art, .interior-services .interior-art { inset: 0; clip-path: none; background-position: 59% 36%; }
+  .interior-hero:not(.interior-about) .interior-art { background-image: url('./concept-architecture-mobile.webp'); }
+  .interior-contact .interior-art { inset: 16px 6% 28px; }
+  .interior-hero::before { background: linear-gradient(0deg, #1C2536 12%, #1C2536d3 42%, #1C25362b 84%); }
+  .interior-caption { inset-block-end: 34px; }
+  .interior-intro { margin: 18px 0 13px; }
+  .interior-columns, .interior-directory { grid-template-columns: minmax(0, 1fr); }
+  .interior-directory ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .interior-directory nav a { height: 100%; font-size: clamp(1.1rem, 6vw, 1.8rem); }
+  .interior-service-image { aspect-ratio: 1.27; }
+  .interior-invitation { align-items: start; flex-direction: column; }
+}
+[hidden] { display: none !important; }
