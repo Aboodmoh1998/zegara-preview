@@ -96,3 +96,11 @@
  .site-footer .footer-address,.interior-footer .footer-address{grid-column:1/-1}
 }
 @media(max-width:360px){.hero-content h1{font-size:clamp(2.25rem,10vw,2.8rem)}.business-card h3{font-size:1.45rem}}
+
+/* Horizontal ZEGARA lockup: the original monogram acts as the first letter. */
+.site-header .brand.header-wordmark{display:inline-flex;align-items:center;justify-content:flex-start;gap:8px;flex:none;padding-block:8px;padding-inline:0;color:var(--signature-gold)!important}
+.site-header .brand.header-wordmark img{height:43px;width:auto;max-width:none;object-fit:contain;flex:none}
+.site-header .brand.header-wordmark .header-wordmark-name{font-family:var(--serif);font-weight:400;font-size:clamp(1.44rem,2.1vw,2rem);line-height:1;letter-spacing:.095em;color:var(--signature-gold);white-space:nowrap}
+@media(max-width:1040px) and (min-width:761px){.site-header .brand.header-wordmark{gap:5px}.site-header .brand.header-wordmark img{height:35px}.site-header .brand.header-wordmark .header-wordmark-name{font-size:1.35rem;letter-spacing:.065em}.site-header .header-inner{gap:12px}.site-header .nav{gap:14px}.site-header .nav-cta{padding-inline:14px;font-size:.68rem}}
+@media(max-width:760px){.site-header .brand.header-wordmark{gap:6px;padding-block:9px}.site-header .brand.header-wordmark img{height:34px;width:auto}.site-header .brand.header-wordmark .header-wordmark-name{font-size:1.56rem;letter-spacing:.085em}}
+@media(max-width:360px){.site-header .brand.header-wordmark img{height:30px}.site-header .brand.header-wordmark .header-wordmark-name{font-size:1.4rem}}
