@@ -8,6 +8,7 @@
   let active = false;
   if (/^[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(email)) {
     const link = document.querySelector('#contact-email');
+    link.textContent = email;
     link.href = 'mailto:' + email + '?subject=' + encodeURIComponent('ZEGARA consultation');
     link.hidden = false;
     active = true;
